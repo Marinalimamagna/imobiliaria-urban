@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UrbanEstate | Imobiliária</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#222;
+}
+
+header{
+background:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 3px 15px rgba(0,0,0,0.08);
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:22px;
+font-weight:700;
+color:#0f172a;
+}
+
+.logo span{
+color:#3b82f6;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#444;
+font-weight:500;
+}
+
+.btn{
+background:#3b82f6;
+color:white;
+padding:10px 18px;
+border-radius:6px;
+}
+
+.hero{
+height:600px;
+background:url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c") center/cover;
+display:flex;
+align-items:center;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.45);
+padding:60px 8%;
+color:white;
+width:100%;
+}
+
+.hero h1{
+font-size:48px;
+max-width:600px;
+margin-bottom:20px;
+}
+
+.search-box{
+background:white;
+padding:20px;
+border-radius:8px;
+display:flex;
+gap:10px;
+max-width:700px;
+}
+
+.search-box input{
+flex:1;
+padding:12px;
+border:1px solid #ddd;
+border-radius:6px;
+}
+
+.search-box button{
+background:#3b82f6;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.section-title{
+font-size:34px;
+margin-bottom:50px;
+text-align:center;
+}
+
+.properties{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#3b82f6;
+font-weight:600;
+margin-top:10px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+text-align:center;
+}
+
+.feature{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 8px 25px rgba(0,0,0,0.06);
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.cta{
+background:#3b82f6;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.cta h2{
+font-size:36px;
+margin-bottom:20px;
+}
+
+.cta button{
+padding:15px 35px;
+border:none;
+background:white;
+color:#3b82f6;
+font-weight:600;
+border-radius:6px;
+cursor:pointer;
+}
+
+footer{
+background:#0f172a;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:36px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.search-box{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Urban<span>Estate</span></div>
+
+<nav>
+
+<a href="#">Início</a>
+<a href="#">Imóveis</a>
+<a href="#">Sobre</a>
+<a href="#">Contato</a>
+<a class="btn" href="#">Anunciar imóvel</a>
+
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Encontre o imóvel perfeito para viver ou investir</h1>
+
+<div class="search-box">
+
+<input placeholder="Cidade ou bairro">
+
+<input placeholder="Tipo de imóvel">
+
+<button>Buscar</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="section-title">Imóveis em destaque</h2>
+
+<div class="properties">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6">
+<div class="card-content">
+<h3>Casa moderna</h3>
+<p>3 quartos • 2 banheiros • garagem</p>
+<div class="price">R$ 780.000</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+<div class="card-content">
+<h3>Casa de luxo</h3>
+<p>4 quartos • piscina • área gourmet</p>
+<div class="price">R$ 1.250.000</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+<div class="card-content">
+<h3>Apartamento moderno</h3>
+<p>2 quartos • varanda • garagem</p>
+<div class="price">R$ 520.000</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6">
+<div class="card-content">
+<h3>Casa com jardim</h3>
+<p>3 quartos • área verde</p>
+<div class="price">R$ 650.000</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<h2 class="section-title">Por que escolher nossa imobiliária</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>Imóveis selecionados</h3>
+<p>Selecionamos apenas imóveis de qualidade.</p>
+</div>
+
+<div class="feature">
+<h3>Atendimento especializado</h3>
+<p>Corretores prontos para ajudar você.</p>
+</div>
+
+<div class="feature">
+<h3>Melhores oportunidades</h3>
+<p>Ofertas exclusivas de compra e aluguel.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d">
+
+<div>
+
+<h2>Sobre a UrbanEstate</h2>
+
+<p>
+Somos uma imobiliária especializada em conectar pessoas ao imóvel ideal. Trabalhamos com compra, venda e aluguel de imóveis com atendimento personalizado e transparência.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="cta">
+
+<h2>Quer anunciar seu imóvel conosco?</h2>
+
+<button>Fale com um corretor</button>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 UrbanEstate Imobiliária</p>
+
+</footer>
+
+
+</body>
+</html>
